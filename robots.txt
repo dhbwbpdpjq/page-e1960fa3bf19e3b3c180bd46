@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-4692f203b6.adlak.cn/sitemap.xml

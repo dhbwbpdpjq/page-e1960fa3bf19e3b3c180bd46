@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "032e3d0508a0fa8d41be5f99",
+  "owner": "dhbwbpdpjq",
+  "repo": "page-e1960fa3bf19e3b3c180bd46",
+  "title": "FlyBit机场(FlyBit)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e1960fa3bf19e3b3c180bd46",
+      "a": "FlyBit机场(FlyBit)",
+      "b": "",
+      "entity": "FlyBit机场(FlyBit)",
+      "brand": "FlyBit机场(FlyBit)",
+      "separator": "",
+      "path": "index.html",
+      "hash": "f57b7443da3bf4ebd4e3625741152bdcef5727fb04da79d17fabeff083a6d60b",
+      "content": {
+        "keyword1": "FlyBit机场(FlyBit)",
+        "keyword2": "",
+        "primary_entity": "FlyBit机场(FlyBit)",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "FlyBit机场提供分层流量套餐、多设备在线、专线节点与流媒体解锁服务。按月或按年付费，按需选择。",
+          "AI_DESCRIPTION": "FlyBit机场提供分层流量套餐、多设备在线、专线节点与流媒体解锁服务。按月或按年付费，按需选择。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n* {box-sizing: border-box;margin: 0;padding: 0}\nhtml {-webkit-text-size-adjust: 100%}\nbody {background: #f6f0e6;color: #2a2522;font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", sans-serif;font-size: 16px;line-height: 1.7;letter-spacing: 0.02em}\nmain {display: block}\na {color: #8b3a2e;text-decoration: none;border-bottom: 1px solid rgba(139,58,46,0.3)}\na:hover {color: #6b2a20;border-bottom-color: #6b2a20}\nh1, h2, h3 {font-weight: 800;letter-spacing: -0.03em;color: #1a1612}\nstrong, b {color: #8b3a2e}\n.hero {min-height: 100vh;display: flex;flex-direction: column;justify-content: space-between;padding: 5vw 5vw 3vw;background: #f6f0e6;position: relative}\n.hero-mark {display: flex;justify-content: space-between;font-size: 0.75rem;text-transform: uppercase;letter-spacing: 0.2em;color: rgba(42,37,34,0.6)}\n.hero-name {font-size: clamp(4rem, 22vw, 22rem);line-height: 0.82;font-weight: 900;color: #8b3a2e;letter-spacing: -0.06em;word-break: break-word;margin: 3vw 0}\n.hero-tag {font-size: 1.05rem;max-width: 38rem;color: #3a3530;margin-bottom: 2rem}\n.hero-jump {display: flex;flex-wrap: wrap;gap: 1.5rem;font-size: 0.95rem;text-transform: uppercase;letter-spacing: 0.1em}\n.hero-jump a {border-bottom: 2px solid #8b3a2e;padding-bottom: 2px}\n.section {padding: 6vw 5vw;border-top: 1px solid rgba(42,37,34,0.15)}\n.section-label {font-size: 0.8rem;text-transform: uppercase;letter-spacing: 0.2em;color: rgba(42,37,34,0.55);margin-bottom: 1.5rem}\n.section-title {font-size: clamp(1.8rem, 4vw, 2.8rem);line-height: 1.15;margin-bottom: 2rem;max-width: 36rem}\n.intro-grid {display: grid;grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));gap: 1.5rem;margin-bottom: 3rem}\n.intro-item {border: 1px dashed rgba(139,58,46,0.5);padding: 1.4rem;background: rgba(255,250,240,0.6)}\n.intro-item h3 {font-size: 1.05rem;margin-bottom: 0.5rem;color: #8b3a2e}\n.intro-item p {font-size: 0.95rem;line-height: 1.6}\n.use-list {list-style: none;counter-reset: step;max-width: 42rem}\n.use-list li {counter-increment: step;padding: 1.2rem 0 1.2rem 3rem;border-bottom: 1px dashed rgba(42,37,34,0.25);position: relative}\n.use-list li::before {content: counter(step, decimal-leading-zero);position: absolute;left: 0;top: 1.2rem;font-weight: 800;color: #8b3a2e;font-size: 0.95rem}\n.plans {display: flex;flex-direction: column;gap: 1.5rem;max-width: 48rem}\n.plan {border: 2px dashed #8b3a2e;background: rgba(255,250,240,0.7);padding: 2rem;position: relative}\n.plan-featured {background: #8b3a2e;color: #f6f0e6;border-color: #1a1612}\n.plan-featured h3, .plan-featured strong {color: #f6f0e6}\n.plan-featured .plan-price {color: #f6f0e6}\n.plan-head {display: flex;justify-content: space-between;align-items: baseline;flex-wrap: wrap;gap: 1rem;margin-bottom: 1.5rem}\n.plan-name {font-size: 1.4rem;font-weight: 800}\n.plan-price {font-size: 1.8rem;font-weight: 800;color: #8b3a2e}\n.plan-annual {font-size: 0.85rem;margin-bottom: 1.2rem;opacity: 0.85}\n.plan-features {list-style: none;display: grid;gap: 0.6rem}\n.plan-features li {padding-left: 1.4rem;position: relative;font-size: 0.95rem}\n.plan-features li::before {content: \"›\";position: absolute;left: 0;color: #8b3a2e;font-weight: 800}\n.plan-featured .plan-features li::before {color: #f6f0e6}\n.plan-badge {position: absolute;top: -1px;right: -1px;background: #1a1612;color: #f6f0e6;font-size: 0.7rem;letter-spacing: 0.15em;padding: 0.3rem 0.8rem;text-transform: uppercase}\n.clients-note {border: 1px dashed rgba(139,58,46,0.5);padding: 1.5rem;background: rgba(255,250,240,0.6);font-size: 0.95rem}\n.faq-list {list-style: none;counter-reset: faq;max-width: 48rem}\n.faq-list li {counter-increment: faq;padding: 1.5rem 0 1.5rem 3rem;border-bottom: 1px dashed rgba(42,37,34,0.25);position: relative}\n.faq-list li::before {content: counter(faq, decimal-leading-zero);position: absolute;left: 0;top: 1.5rem;font-weight: 800;color: #8b3a2e;font-size: 0.95rem}\n.faq-list h3 {font-size: 1.05rem;margin-bottom: 0.6rem}\n.faq-list p {font-size: 0.95rem;line-height: 1.6}\n.footer {padding: 4vw 5vw;border-top: 1px solid rgba(42,37,34,0.15);font-size: 0.85rem;color: rgba(42,37,34,0.6)}\n.footer-jump {display: flex;flex-wrap: wrap;gap: 1.5rem;margin-bottom: 1.5rem}\n.footer-jump a {border-bottom: 1px solid rgba(42,37,34,0.3);color: rgba(42,37,34,0.7)}\n@media (max-width: 640px) {\n  .hero {padding: 8vw 5vw 6vw}\n  .hero-name {font-size: clamp(3rem, 18vw, 6rem)}\n  .plan {padding: 1.5rem}\n}\n</style><main>\n<section class=\"hero\">\n  <div class=\"hero-mark\">\n    <span>FlyBit / 001</span>\n    <span>务实网络加速</span>\n  </div>\n  <h1 class=\"hero-name\">FlyBit机场(FlyBit) · FlyBit</h1>\n  <p class=\"hero-tag\">按月计费、按设备数分级、按流量计量的加速服务。不做无限套餐的承诺，只提供可核对的用量与可预期的线路。</p>\n  <nav class=\"hero-jump\">\n    <a href=\"#about\">服务说明</a>\n    <a href=\"#use\">使用步骤</a>\n    <a href=\"#plans\">套餐与价格</a>\n    <a href=\"#clients\">客户端</a>\n    <a href=\"#faq\">常见问题</a>\n  </nav>\n</section>\n\n<section id=\"about\" class=\"section\">\n  <div class=\"section-label\">服务说明</div>\n  <h2 class=\"section-title\">把网络加速当成水电账单来看待</h2>\n  <div class=\"intro-grid\">\n    <article class=\"intro-item\">\n      <h3>流量可查</h3>\n      <p>后台按月显示已用与剩余流量，精确到 GB，不做“不限速即不限量”的文字处理。</p>\n    </article>\n    <article class=\"intro-item\">\n      <h3>设备分级</h3>\n      <p>套餐决定同时在线设备数，超出按单设备计数提示，不静默踢线。</p>\n    </article>\n    <article class=\"intro-item\">\n      <h3>线路分层</h3>\n      <p>基础版使用普通节点池，旗舰版以上接入 IPLC 专线，团队版可定制路由。</p>\n    </article>\n    <article class=\"intro-item\">\n      <h3>续费透明</h3>\n      <p>到期不自动扣费，不绑定支付方式，需要手动续订或购买叠加包。</p>\n    </article>\n  </div>\n</section>\n\n<section id=\"use\" class=\"section\">\n  <div class=\"section-label\">使用步骤</div>\n  <h2 class=\"section-title\">从注册到上线共四步</h2>\n  <ol class=\"use-list\">\n    <li>注册账号并验证邮箱，密码使用 bcrypt 存储，不记录明文。</li>\n    <li>选择套餐并完成支付，支持按月或按年付费，年付价格约为月付的十倍。</li>\n    <li>在后台复制订阅地址，导入对应客户端；也可单独下载节点配置文件。</li>\n    <li>连接节点后打开用量页面核对已计入流量，异常可在工单中提交节点与时间。</li>\n  </ol>\n</section>\n\n<section id=\"plans\" class=\"section\">\n  <div class=\"section-label\">套餐与价格</div>\n  <h2 class=\"section-title\">三档套餐，按流量与设备数区分</h2>\n  <div class=\"plans\">\n    <article class=\"plan\">\n      <div class=\"plan-head\">\n        <h3 class=\"plan-name\">基础版</h3>\n        <div class=\"plan-price\">¥15/月</div>\n      </div>\n      <p class=\"plan-annual\">按年付仅需 <strong>¥150/年</strong></p>\n      <ul class=\"plan-features\">\n        <li>每月 <strong>100GB</strong> 流量</li>\n        <li>支持 <strong>3 台</strong> 设备同时在线</li>\n        <li>解锁基础流媒体</li>\n        <li>普通线路节点池</li>\n      </ul>\n    </article>\n\n    <article class=\"plan plan-featured\">\n      <span class=\"plan-badge\">推荐</span>\n      <div class=\"plan-head\">\n        <h3 class=\"plan-name\">旗舰版</h3>\n        <div class=\"plan-price\">¥35/月</div>\n      </div>\n      <p class=\"plan-annual\">按年付仅需 <strong>¥350/年</strong></p>\n      <ul class=\"plan-features\">\n        <li>每月 <strong>300GB</strong> 流量</li>\n        <li>支持 <strong>5 台</strong> 设备同时在线</li>\n        <li>全节点原生流媒体解锁</li>\n        <li>IPLC 专线游戏加速优化</li>\n        <li>7×24 优先工单支持</li>\n      </ul>\n    </article>\n\n    <article class=\"plan\">\n      <div class=\"plan-head\">\n        <h3 class=\"plan-name\">团队版</h3>\n        <div class=\"plan-price\">¥85/月</div>\n      </div>\n      <p class=\"plan-annual\">按年付仅需 <strong>¥850/年</strong></p>\n      <ul class=\"plan-features\">\n        <li>每月 <strong>1000GB</strong> 流量</li>\n        <li>支持 <strong>20 台</strong> 设备同时在线</li>\n        <li>VIP 专属高带宽节点</li>\n        <li>支持企业定制路由</li>\n        <li>专属客户经理服务</li>\n      </ul>\n    </article>\n  </div>\n</section>\n\n<section id=\"clients\" class=\"section\">\n  <div class=\"section-label\">客户端</div>\n  <h2 class=\"section-title\">订阅地址通用，客户端按平台自选</h2>\n  <div class=\"clients-note\">\n    <p>FlyBit 采用标准订阅协议，后台提供统一订阅地址与节点配置文件，可导入主流第三方客户端使用。平台对应的客户端选择、版本差异与导入方式请以官方文档为准，本页不提供下载链接与版本声明。</p>\n    <p>如导入后出现节点不刷新或连接失败，请先核对订阅地址是否完整复制，再通过工单提交客户端名称与系统版本。</p>\n  </div>\n</section>\n\n<section id=\"faq\" class=\"section\">\n  <div class=\"section-label\">常见问题</div>\n  <h2 class=\"section-title\">购买前需要确认的几件事</h2>\n  <ol class=\"faq-list\">\n    <li>\n      <h3>套餐流量用完后会怎样？</h3>\n      <p>当月流量耗尽后连接会被暂停，不影响下月自动恢复。如需临时加量，可在后台购买叠加流量包，按 GB 计价，有效期至当月月底。</p>\n    </li>\n    <li>\n      <h3>可以同时在使用多台设备吗？</h3>\n      <p>可以。同时在线设备数由套餐决定：基础版 <strong>3 台</strong>、旗舰版 <strong>5 台</strong>、团队版 <strong>20 台</strong>。超出限制时新连接会被拒绝，不会静默断开已有连接。</p>\n    </li>\n    <li>\n      <h3>年付和月付的服务内容有区别吗？</h3>\n      <p>没有。年付只是支付周期的优惠，套餐流量、设备数、节点池与月付完全一致。不设“年付专享节点”之类的分层。</p>\n    </li>\n    <li>\n      <h3>支持哪些支付方式？</h3>\n      <p>后台支持支付宝与常见加密货币支付。支付完成后后台自动到账并开通套餐，无需人工确认。退款政策以购买时页面展示为准。</p>\n    </li>\n    <li>\n      <h3>切换套餐后剩余流量怎么算？</h3>\n      <p>升级套餐时，按剩余天数比例补差价并立即生效，当月流量按新套餐额度重新计算。降级套餐在下个计费周期生效，当月仍按原套餐执行。</p>\n    </li>\n    <li>\n      <h3>节点列表多久更新一次？</h3>\n      <p>节点增删通常每月一次，临时维护会在公告栏提前通知。订阅地址自动包含最新节点，无需手动更换链接。</p>\n    </li>\n  </ol>\n</section>\n</main>\n\n<footer class=\"footer\">\n  <nav class=\"footer-jump\">\n    <a href=\"#about\">服务说明</a>\n    <a href=\"#use\">使用步骤</a>\n    <a href=\"#plans\">套餐</a>\n    <a href=\"#clients\">客户端</a>\n    <a href=\"#faq\">FAQ</a>\n  </nav>\n  <p>FlyBit 为独立加速服务品牌，本页内容仅为服务说明，不构成任何形式的交易承诺。使用前请核对当地网络法规。</p>\n</footer>",
+          "hash": "2f7d6919e5b5951ddb03158e5472de7217005ead31990508126a7fb974e93d86",
+          "seo": {
+            "title": "FlyBit机场 — 务实网络加速服务",
+            "keywords": "FlyBit,FlyBit机场,网络加速,专线服务,IPLC,流媒体解锁",
+            "description": "FlyBit机场提供分层流量套餐、多设备在线、专线节点与流媒体解锁服务。按月或按年付费，按需选择。"
+          },
+          "provider": "grok",
+          "model": "glm-5.3",
+          "design": {
+            "no": "3761",
+            "hero": "2 超大字号品牌名铺满首屏的海报式",
+            "palette": "2 米白配砖红",
+            "nav": "6 无导航，用区块内的跳转链接",
+            "card": "6 虚线框票据风格",
+            "plans_view": "2 纵向列表逐行展开",
+            "faq_view": "2 编号列表",
+            "tone": "6 清单式务实口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "adlak.cn",
+    "host": "p-4692f203b6.adlak.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "671fa1f129a3212fc5f3cc5ad2a5c90a1a620c8d79f94de75da3f5db0ca413b2",
+    "sitemap.xml": "cc17bffdd55fa08859eb926c482abd0e28dbffcd9a99119fbe1688bf421d2bae",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "7c011a46aa1393dd638ae1b277da2474da0dd0d888cec847e79e480135371e0f",
+    "robots.txt": "e097e8fc2e98c33797c0f084b807e78a5c294256efc48d32b294afaa55d69cfe",
+    "4bb4400c2c2323126e2ca6a27d3296be.txt": "c7ba29035fc4146a65c9df9bb59250dbbd13508ffbf70b24aab1691048328fe8"
+  },
+  "revision": "49a532790a4c31442e991bcd2d704df7f450062c992da32a85c1642a07b76eaa"
+}
